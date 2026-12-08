@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "简易螺丝刀",
+  "Description": "可制作并用于开锁的简易螺丝刀。",
+  "Category": "Mods",
+  "CreatedBy": "svechekhov",
+  "CreatedByURL": "",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "EnabledByDefault": true,
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "MadeWithEditor": "1.0.1",
+  "MadeForGameBuild": "1.3.6.3.180352",
+  "PackagedOn": "2026-12-01"
+}
