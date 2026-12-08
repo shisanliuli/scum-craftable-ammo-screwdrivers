@@ -4,7 +4,7 @@ SCUM 简体中文模组资源仓库，包含普通螺丝刀、小螺丝刀、普
 
 ## 下载
 
-- [下载最新简体中文安装包](https://github.com/shisanliuli/scum-craftable-ammo-screwdrivers/releases/latest/download/%E5%8F%AF%E5%88%B6%E4%BD%9C%E7%9A%84.50%E5%AD%90%E5%BC%B9%E5%92%8C%E8%9E%BA%E4%B8%9D%E5%88%80_%E5%85%A8%E6%96%B0%E5%AE%89%E8%A3%85%E5%8C%85_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87.zip)
+- [下载最新简体中文安装包](https://github.com/shisanliuli/scum-craftable-ammo-screwdrivers/releases/latest/download/scum-craftable-ammo-screwdrivers-v1.0.0-zh-CN.zip)
 - [查看所有版本](https://github.com/shisanliuli/scum-craftable-ammo-screwdrivers/releases)
 
 ## 安装
