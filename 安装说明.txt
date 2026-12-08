@@ -3,17 +3,11 @@
 安装步骤
 1. 完全退出 SCUM。
 2. 解压此 ZIP。
-3. 打开“复制到SCUM游戏目录”，把里面的 Content 和 Mods 两个文件夹复制到 SCUM 游戏目录根目录。当前安装路径为：
-   E:\steam\steamapps\common\SCUM\SCUM\
+3. 将“复制到SCUM游戏目录”里的 Content 和 Mods 两个文件夹复制到 SCUM 游戏目录根目录。
 4. 若系统提示同名文件，合并文件夹并覆盖同名的 pakchunk999-CraftablesMerge_P.pak。
 5. 启动游戏，在“工具与杂项 > 工具”中查找“简易螺丝刀”配方。
 
-重要目录结构
-- Content\Paks\~Mods\pakchunk999-CraftablesMerge_P.pak：普通螺丝刀、小螺丝刀、普通 .50 BMG 和 .50 BMG AP 配方。
-- Mods\Improvised_Screwdriver\Content\Paks\WindowsNoEditor\Improvised_Screwdriver.pak：简易螺丝刀物品、制作配方、模型、图标及开锁数据。
-- 插件目录内同时包含 .uplugin、AssetRegistry.bin 和 Config\Game.ini，须随插件文件夹一起复制。
+注意插件目录结构
+简易螺丝刀插件及其 AssetRegistry.bin、.uplugin、Config/Game.ini 必须一起放在 SCUM/Mods/Improvised_Screwdriver。插件 PAK 必须位于 Mods/Improvised_Screwdriver/Content/Paks/WindowsNoEditor，不要放进 Content/Paks/~Mods。
 
-不要把 Improvised_Screwdriver.pak 放入 Content\Paks\~Mods。它必须保留在 Mods\Improvised_Screwdriver\Content\Paks\WindowsNoEditor。
-
-汉化内容
-简易螺丝刀名称、描述和插件显示名称已汉化。四条原有普通配方材料与技能等级数值保持原样。
+详细配方、各技能等级材料用量和工具槽说明请阅读压缩包内的“模组介绍.txt”。
